@@ -14,7 +14,7 @@ export const experience = [
   ],
   tags: [
     'Incident Response',
-    'Grelog',
+    'Greylog',
     'Microsoft Defender',
     'Wazuh SIEM',
     'Threat Detection',
