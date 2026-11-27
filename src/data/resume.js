@@ -1,9 +1,32 @@
 export const experience = [
   {
+  id: 'mmcy-ir-analyst',
+  role: 'Cybersecurity Incident Response Analyst',
+  company: 'MMCY',
+  period: 'Nov 2026 – Present',
+  type: 'current',
+  highlights: [
+    'Investigate and triage security alerts using Wazuh SIEM and endpoint telemetry, analyzing suspicious activity, authentication events, and potential security incidents.',
+    'Perform evidence-based incident investigations, correlating endpoint, network, and system logs to identify root causes, assess impact, and support incident resolution.',
+    'Analyze endpoint security and vulnerability findings across 1,500+ monitored endpoints, identifying exposure trends and supporting risk-based remediation prioritization.',
+    'Develop security reports, incident documentation, and operational metrics to improve visibility into incident trends, endpoint coverage, and security posture.',
+    'Coordinate with IT and infrastructure teams on incident containment, remediation, and security monitoring improvements.'
+  ],
+  tags: [
+    'Incident Response',
+    'Wazuh SIEM',
+    'Threat Detection',
+    'Endpoint Security',
+    'Log Analysis',
+    'Vulnerability Management',
+    'Security Reporting'
+  ],
+},
+  {
     id: 'mmcy-lead',
     role: 'IT Team Lead',
     company: 'MMCY',
-    period: 'Apr 2026 – Sep 2026',
+    period: 'Apr 2026 – Nov 2026',
     type: 'Past',
     highlights: [
       'Lead and mentor IT support staff, overseeing daily operations, incident management, and escalations to ensure system reliability and SLA compliance across the organization.',
