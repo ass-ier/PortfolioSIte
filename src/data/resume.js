@@ -14,12 +14,13 @@ export const experience = [
   ],
   tags: [
     'Incident Response',
+    'Grelog',
+    'Microsoft Defender',
     'Wazuh SIEM',
     'Threat Detection',
     'Endpoint Security',
     'Log Analysis',
-    'Vulnerability Management',
-    'Security Reporting'
+    'Vulnerability Management'
   ],
 },
   {
